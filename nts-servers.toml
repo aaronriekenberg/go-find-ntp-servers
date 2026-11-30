@@ -20,6 +20,7 @@ servers = [
     "ohio.time.system76.com",
     "oregon.time.system76.com",
     "virginia.time.system76.com",
+    "quicktime.quickok.net",
     "stratum1.time.cifelli.xyz",
     "time-gps.globalentry.systems",
     "time.cifelli.xyz",
