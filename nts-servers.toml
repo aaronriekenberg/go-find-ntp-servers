@@ -29,6 +29,7 @@ servers = [
     "ntp1.wiktel.com",
     "ntp2.wiktel.com",
     # VM Sources in US
+    "time.corvaglianetworks.com",
     "ntp-us.aki.sh",
     "nts.dogporkcow.com",
     "time.globalentry.systems",
