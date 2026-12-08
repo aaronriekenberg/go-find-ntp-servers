@@ -28,6 +28,7 @@ servers = [
     "time.txryan.com",
     "ntp1.wiktel.com",
     "ntp2.wiktel.com",
+    "time.internetuniverse.org",
     # VM Sources in US
     "time.corvaglianetworks.com",
     "ntp-us.aki.sh",
