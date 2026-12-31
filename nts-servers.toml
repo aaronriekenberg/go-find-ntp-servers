@@ -32,6 +32,7 @@ servers = [
     # VM Sources in US
     "time.corvaglianetworks.com",
     "ntp-us.aki.sh",
+    "ntp-us.bitecart.net",
     "nts.dogporkcow.com",
     "time.globalentry.systems",
     "time.xargs.org",
